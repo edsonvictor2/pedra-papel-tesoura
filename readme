@@ -1,0 +1,29 @@
+# Jogo Pedra, Papel e Tesoura 🎮✊✋✌️
+
+Um jogo simples de **Pedra, Papel e Tesoura** feito em **Python**, onde o jogador disputa contra a máquina.
+
+---
+
+## 🚀 Como funciona
+- O jogador digita seu **nome**.
+- Escolhe entre: `pedra`, `papel` ou `tesoura`.
+- O computador escolhe uma jogada aleatória.
+- O programa informa quem venceu ou se houve empate.
+
+---
+
+## 🛠️ Tecnologias utilizadas
+- [Python 3](https://www.python.org/)
+- Módulos nativos:
+  - `random` → para a jogada aleatória da máquina.
+  - `time` → para simular um pequeno "processando...".
+
+---
+
+## ▶️ Como executar
+1. Tenha o **Python 3** instalado na sua máquina.
+2. Clone este repositório ou copie o código para um arquivo chamado `jogo.py`.
+3. No terminal, navegue até a pasta do arquivo e rode:
+
+```bash
+python jogo.py
